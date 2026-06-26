@@ -1,0 +1,42 @@
+# Comprehensive Django .gitignore
+
+# 1. Environment Secrets (CRITICAL)
+.env
+.env.[a-zA-Z0-9]*
+enc_secrets.txt
+
+# 2. Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 4. Local Database
+db.sqlite3
+db.sqlite3-journal
+
+# 5. Media & Static uploads (Don't track user uploaded files)
+/media/
+/staticfiles/
+/static_root/
+
+# 6. Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 7. IDE and Code Editors configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
